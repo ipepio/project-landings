@@ -1,24 +1,56 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pi-hub — Runtime autoalojado · MIT</title>
-<meta name="description" content="pi-hub ejecuta agentes persistentes sobre Pi en tu propia infraestructura. Cada uno tiene modelo, espacio de trabajo y memoria propios; tú los administras desde un panel central.">
-<meta property="og:title" content="pi-hub — Runtime autoalojado · MIT">
-<meta property="og:description" content="pi-hub ejecuta agentes persistentes sobre Pi en tu propia infraestructura. Cada uno tiene modelo, espacio de trabajo y memoria propios; tú los administras desde un panel central.">
-<link rel="canonical" href="https://ipepio.github.io/project-landings/pi-hub/">
-<link rel="stylesheet" href="../site.css">
-<link rel="alternate" hreflang="es" href="https://ipepio.github.io/project-landings/pi-hub/"><link rel="alternate" hreflang="en" href="https://ipepio.github.io/project-landings/pi-hub/en.html">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>pi-hub — Runtime de agentes · Autoalojado</title>
+  <meta name="description" content="Ejecuta varios agentes Pi con modelos, sesiones y espacios de trabajo propios. Con pi-hub, el panel es una forma de acceder al trabajo: no es el proceso que lo ejecuta.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="pi-hub — Runtime de agentes · Autoalojado">
+  <meta property="og:description" content="Ejecuta varios agentes Pi con modelos, sesiones y espacios de trabajo propios. Con pi-hub, el panel es una forma de acceder al trabajo: no es el proceso que lo ejecuta.">
+  <meta property="og:url" content="https://ipepio.github.io/project-landings/pi-hub/">
+  <meta property="og:image" content="https://ipepio.dev/api/media/file/pi-hub-portfolio-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ipepio.github.io/project-landings/pi-hub/">
+<link rel="alternate" hreflang="es" href="https://ipepio.github.io/project-landings/pi-hub/">
+<link rel="alternate" hreflang="en" href="https://ipepio.github.io/project-landings/pi-hub/en.html">
+<link rel="alternate" hreflang="x-default" href="https://ipepio.github.io/project-landings/pi-hub/">
+  <link rel="icon" href="../media/pi-hub-mark.png">
+  <link rel="stylesheet" href="../site.css?v=bb9f3e6894">
 </head>
-<body class="pi-hub">
+<body class="project pi-hub">
 <a class="skip" href="#content">Ir al contenido</a>
-<header><div class="wrap bar"><a href="./" class="brand">pi-hub</a><nav aria-label="Navegación"><a href="./en.html" lang="en" hreflang="en">English</a><a href="https://github.com/ipepio/pi-hub">GitHub ↗</a></nav></div></header>
+
+<header><div class="wrap topbar">
+  <a class="brand" href="./"><img class="mark" src="../media/pi-hub-mark.png" width="28" height="28" alt="">pi-hub</a>
+  <nav aria-label="Navegación principal"><a class="jump" href="#producto">Producto</a><a class="jump" href="#arquitectura">Arquitectura</a><a class="language" href="./en.html" lang="en" hreflang="en">English</a><a href="https://github.com/ipepio/pi-hub">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
 <main id="content">
-<section class="wrap hero"><div><p class="kicker">Runtime autoalojado · MIT</p><h1>Agentes que siguen ahí cuando cierras la pestaña.</h1><p class="lead">pi-hub ejecuta agentes persistentes sobre Pi en tu propia infraestructura. Cada uno tiene modelo, espacio de trabajo y memoria propios; tú los administras desde un panel central.</p><div class="actions"><a class="button primary" href="https://github.com/ipepio/pi-hub#instalación-rápida-con-docker">Empezar con Docker ↗</a><a class="button" href="https://github.com/ipepio/pi-hub">Código fuente</a></div></div>
-<figure class="diagram"><figcaption><strong>Un punto de control, agentes separados</strong><span class="stamp">v0.12.0</span></figcaption><ol><li class="step"><h3>01 · Panel / API</h3><p>El panel y las integraciones consumen la misma API versionada del Manager.</p></li><li class="step"><h3>02 · Manager</h3><p>Guarda la configuración, supervisa los procesos y centraliza el ciclo de vida.</p></li><li class="step"><h3>03 · Runner + Pi</h3><p>Cada agente vive en su propio proceso con su configuración y su catálogo de sesiones.</p></li></ol></figure></section>
-<section class="wrap features"><h2>Bajo el capó</h2><div class="grid"><article class="card"><h3>Sesiones persistentes</h3><p>Recupera conversaciones por agente. El panel web y Telegram pueden seleccionar sesiones por separado.</p></article><article class="card"><h3>El turno no depende de la pestaña</h3><p>Cerrar una conexión no cancela el trabajo. El runtime controla la concurrencia y reconcilia turnos tras reiniciar el Manager.</p></article><article class="card"><h3>Canales a tu medida</h3><p>Usa el canal web y, si lo configuras, añade Telegram y voz.</p></article><article class="card"><h3>Tú decides dónde corre</h3><p>La documentación incluye Docker y systemd. Hace falta configurar tus proveedores y el acceso al runtime; no es un servicio SaaS.</p></article></div></section>
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="hero-copy"><p class="mono eyebrow">Runtime de agentes · Autoalojado</p><h1 id="headline">Varios agentes Pi, cada uno con sus sesiones.</h1>
+      <p class="lead">Ejecuta varios agentes Pi con modelos, sesiones y espacios de trabajo propios. Con pi-hub, el panel es una forma de acceder al trabajo: no es el proceso que lo ejecuta.</p><div class="actions"><a class="button primary" href="https://github.com/ipepio/pi-hub/blob/v0.12.0/README.md#instalación-rápida-con-docker">Instalar con Docker <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/ipepio/pi-hub/blob/v0.12.0/docs/manager-api-v1.md">Consultar la API <span aria-hidden="true">↗</span></a></div>
+      <p class="status"><span aria-hidden="true"></span>Autoalojado con Docker o systemd · MIT</p></div>
+    <figure class="product-frame" id="ejemplo">
+      <div class="frame-bar"><strong>Dos encargos, dos conversaciones</strong><span class="version">v0.12.0</span></div>
+      <div class="runtime-panel"><div class="services"><span>Panel web</span><span>Manager</span><span>Runner + Pi</span></div><ol><li><strong>Abre una sesión para preparar una entrega</strong><p>El Manager registra la sesión y el Runner mantiene su contexto.</p></li><li><strong>Cambia a otro encargo</strong><p>Crea una sesión aparte en el mismo agente sin mezclar el historial.</p></li><li><strong>Vuelve a la primera conversación</strong><p>Selecciona la entrega en el panel o continúa en Telegram, sin cambiar la selección del otro canal.</p></li></ol></div>
+      <figcaption>Flujo ilustrado · catálogo de sesiones en v0.12.0</figcaption>
+    </figure>
+  </section>
+  <section class="band" id="producto"><div class="wrap">
+    <p class="mono eyebrow">01 / Producto</p><h2>Una superficie de control para varios agentes.</h2><ol class="steps"><li><span class="mono" aria-hidden="true">01</span><h3>Define el agente</h3><p>Asigna modelo, espacio de trabajo y configuración a cada perfil. Un agente de documentación no tiene por qué compartir el contexto de otro.</p></li><li><span class="mono" aria-hidden="true">02</span><h3>Elige la conversación</h3><p>Abre o recupera sesiones del catálogo del agente. Web y Telegram pueden tener selecciones distintas.</p></li><li><span class="mono" aria-hidden="true">03</span><h3>Controla su ciclo de vida</h3><p>Consulta y ordena al runtime desde el panel o por API. Si pierdes conexión, no tienes que relanzar el turno a ciegas.</p></li></ol>
+  </div></section>
+  <section class="wrap architecture" id="arquitectura">
+    <div class="architecture-copy"><p class="mono eyebrow">02 / Arquitectura</p><h2>El Manager es la frontera</h2>
+      <p class="lead">El panel y las integraciones llaman a la misma API. El Manager supervisa los Runners, registra el estado y no necesita exponer el puerto de cada agente al cliente.</p><dl class="facts"><div><dt>Un turno por agente</dt><dd>La admisión bloquea turnos simultáneos para el mismo agente, no el resto del runtime.</dd></div><div><dt>Recuperación sin fingir continuidad</dt><dd>El Manager reconcilia el estado registrado tras reiniciar. No promete repetir el stream perdido.</dd></div><div><dt>Operado por ti</dt><dd>Configuras proveedores, acceso y persistencia. No hay un servicio SaaS ni un panel público de producción detrás de esta landing.</dd></div></dl></div>
+    <figure class="architecture-figure">
+      <img class="diagram" loading="lazy" src="./architecture-es.svg" alt="El panel y las integraciones llaman a la misma API. El Manager supervisa los Runners, registra el estado y no necesita exponer el puerto de cada agente al cliente.">
+      <figcaption><a class="text-link" href="./architecture-es.svg">Ver diagrama completo <span aria-hidden="true">→</span></a><a class="text-link" href="./architecture-es.mmd">Fuente Mermaid <span aria-hidden="true">→</span></a></figcaption>
+    </figure>
+  </section>
+  <section class="band"><div class="wrap resources"><div><p class="mono eyebrow">03 / pi-hub</p><h2>Pruébalo o sigue el código</h2></div>
+    <ul><li><a href="https://github.com/ipepio/pi-hub/releases/tag/v0.12.0">Release v0.12.0 <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/ipepio/pi-hub/blob/v0.12.0/docs/agent-sessions.md">Catálogo de sesiones <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/ipepio/pi-hub">Código fuente · MIT <span aria-hidden="true">↗</span></a></li><li><a href="https://ipepio.dev/es/projects/pi-hub">Caso de estudio <span aria-hidden="true">↗</span></a></li></ul></div></section>
 </main>
-<footer><div class="wrap"><span>pi-hub · Isaac Pepió</span><a href="https://ipepio.dev/es/projects/pi-hub">Caso de estudio ↗</a><a href="../">Más proyectos</a></div></footer>
+<footer><div class="wrap"><span>pi-hub · Isaac Pepió</span><a href="../">Proyectos <span aria-hidden="true">→</span></a></div></footer>
 </body>
 </html>

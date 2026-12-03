@@ -1,0 +1,8 @@
+flowchart TB
+  PDF["Local PDF"] --> Page{"PDFium · readable text?"}
+  Page -->|Yes| Native["Native extraction"]
+  Page -->|No| OCR["Rasterization and CPU OCR"]
+  Native --> Layout["Shared model · order and structure"]
+  OCR --> Layout
+  Layout --> Preview["Markdown preview"]
+  Preview --> Out[("Export · .md and images")]

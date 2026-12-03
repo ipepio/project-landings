@@ -1,0 +1,6 @@
+flowchart TB
+  Desk["Workspace · Vue"] <-->|IPC| Host["Native host · Tauri / Rust"]
+  Host --> Tools["Tools · browser, terminal, and documents"]
+  Host <-->|RPC over stdio| Agent["One Pi process per session"]
+  Agent --> Log[("Conversation · JSONL")]
+  Log -. indexing .-> Search[("Local search · SQLite FTS5")]

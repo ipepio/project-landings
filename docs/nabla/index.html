@@ -1,24 +1,56 @@
 <!doctype html>
 <html lang="es">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Nabla — Asistente de escritorio · Código abierto</title>
-<meta name="description" content="Nabla reúne chat, archivos, terminal, navegador y documentos en un espacio de trabajo de escritorio. Cambia de contexto sin perder la conversación ni las pestañas que ya tenías abiertas.">
-<meta property="og:title" content="Nabla — Asistente de escritorio · Código abierto">
-<meta property="og:description" content="Nabla reúne chat, archivos, terminal, navegador y documentos en un espacio de trabajo de escritorio. Cambia de contexto sin perder la conversación ni las pestañas que ya tenías abiertas.">
-<link rel="canonical" href="https://ipepio.github.io/project-landings/nabla/">
-<link rel="stylesheet" href="../site.css">
-<link rel="alternate" hreflang="es" href="https://ipepio.github.io/project-landings/nabla/"><link rel="alternate" hreflang="en" href="https://ipepio.github.io/project-landings/nabla/en.html">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>Nabla — Agentes de código · Escritorio</title>
+  <meta name="description" content="Nabla es un escritorio para trabajar con agentes de código. Pide un cambio, comprueba los archivos y abre la aplicación junto a la conversación. Al volver al proyecto, no tienes que reconstruir el contexto.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nabla — Agentes de código · Escritorio">
+  <meta property="og:description" content="Nabla es un escritorio para trabajar con agentes de código. Pide un cambio, comprueba los archivos y abre la aplicación junto a la conversación. Al volver al proyecto, no tienes que reconstruir el contexto.">
+  <meta property="og:url" content="https://ipepio.github.io/project-landings/nabla/">
+  <meta property="og:image" content="https://ipepio.dev/api/media/file/nabla-portfolio-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ipepio.github.io/project-landings/nabla/">
+<link rel="alternate" hreflang="es" href="https://ipepio.github.io/project-landings/nabla/">
+<link rel="alternate" hreflang="en" href="https://ipepio.github.io/project-landings/nabla/en.html">
+<link rel="alternate" hreflang="x-default" href="https://ipepio.github.io/project-landings/nabla/">
+  <link rel="icon" href="../media/nabla-mark.png">
+  <link rel="stylesheet" href="../site.css?v=bb9f3e6894">
 </head>
-<body class="nabla">
+<body class="project nabla">
 <a class="skip" href="#content">Ir al contenido</a>
-<header><div class="wrap bar"><a href="./" class="brand">Nabla</a><nav aria-label="Navegación"><a href="./en.html" lang="en" hreflang="en">English</a><a href="https://github.com/ipepio/nabla">GitHub ↗</a></nav></div></header>
+
+<header><div class="wrap topbar">
+  <a class="brand" href="./"><img class="mark" src="../media/nabla-mark.png" width="28" height="28" alt="">Nabla</a>
+  <nav aria-label="Navegación principal"><a class="jump" href="#producto">Producto</a><a class="jump" href="#arquitectura">Arquitectura</a><a class="language" href="./en.html" lang="en" hreflang="en">English</a><a href="https://github.com/ipepio/nabla">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
 <main id="content">
-<section class="wrap hero"><div><p class="kicker">Asistente de escritorio · Código abierto</p><h1>Trabaja con tus agentes sin salir de tu proyecto.</h1><p class="lead">Nabla reúne chat, archivos, terminal, navegador y documentos en un espacio de trabajo de escritorio. Cambia de contexto sin perder la conversación ni las pestañas que ya tenías abiertas.</p><div class="actions"><a class="button primary" href="https://github.com/ipepio/nabla/releases/latest">Ver descargas ↗</a><a class="button" href="https://github.com/ipepio/nabla">Código fuente</a></div></div>
-<figure class="diagram"><figcaption><strong>De una tarea a un resultado</strong><span class="stamp">v0.4.6</span></figcaption><ol><li class="step"><h3>01 · Pide</h3><p>Abre una sesión en la carpeta del proyecto y dale al agente una tarea concreta.</p></li><li class="step"><h3>02 · Comprueba</h3><p>Contrasta archivos, salida del terminal y una vista de la app desde el mismo espacio.</p></li><li class="step"><h3>03 · Entrega</h3><p>Conserva el hilo y exporta un documento Markdown a Word cuando necesites compartirlo.</p></li></ol></figure></section>
-<section class="wrap features"><h2>Bajo el capó</h2><div class="grid"><article class="card"><h3>Un entorno por proyecto</h3><p>Las sesiones tienen su propio proceso Pi. Navegador, terminal y paneles se conservan al volver a un workspace.</p></article><article class="card"><h3>Aísla los cambios</h3><p>Crea worktrees desde el escritorio y separa una prueba del checkout principal.</p></article><article class="card"><h3>Abre el producto, no solo el código</h3><p>El navegador integrado tiene pestañas independientes para documentación, previews o sesiones autenticadas.</p></article><article class="card"><h3>Estado del producto</h3><p>Versiones públicas para macOS (Apple silicon) y Windows x64 en la última release verificada. Comprueba los artefactos de cada versión.</p></article></div></section>
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="hero-copy"><p class="mono eyebrow">Agentes de código · Escritorio</p><h1 id="headline">Del encargo al cambio revisado, en una sola ventana.</h1>
+      <p class="lead">Nabla es un escritorio para trabajar con agentes de código. Pide un cambio, comprueba los archivos y abre la aplicación junto a la conversación. Al volver al proyecto, no tienes que reconstruir el contexto.</p><div class="actions"><a class="button primary" href="https://github.com/ipepio/nabla/releases/latest">Descargar Nabla <span aria-hidden="true">↗</span></a><a class="button secondary" href="#producto">Ver el flujo de trabajo <span aria-hidden="true">→</span></a></div>
+      <p class="status"><span aria-hidden="true"></span>Apple silicon · Windows x64 · Linux .deb x64</p></div>
+    <figure class="product-frame" id="ejemplo">
+      <div class="frame-bar"><strong>Un proyecto, del chat a la revisión</strong><span class="version">v0.4.6</span></div>
+      <div class="workspace-panel"><div class="prompt"><span aria-hidden="true">✦</span><div><strong>Prepara un cambio en el formulario</strong><p>Abre una sesión en el proyecto y aísla el cambio en un worktree.</p></div></div><dl class="workspace-tools"><div><dt>Archivos</dt><dd>Revisa el diff</dd></div><div><dt>Terminal</dt><dd>Ejecuta los tests</dd></div><div><dt>Navegador</dt><dd>Comprueba la preview</dd></div><div><dt>Documento</dt><dd>Exporta las notas a Word</dd></div></dl></div>
+      <figcaption>Ejemplo de uso, no una captura del producto</figcaption>
+    </figure>
+  </section>
+  <section class="band" id="producto"><div class="wrap">
+    <p class="mono eyebrow">01 / Producto</p><h2>El cambio no termina cuando el agente contesta.</h2><ol class="steps"><li><span class="mono" aria-hidden="true">01</span><h3>Aísla el encargo</h3><p>Abre una sesión en el repositorio y usa un worktree si quieres probar en paralelo sin mezclar el cambio con el checkout principal.</p></li><li><span class="mono" aria-hidden="true">02</span><h3>Comprueba la aplicación</h3><p>Lee los archivos y la salida del terminal. Abre documentación y una preview en pestañas separadas del navegador integrado.</p></li><li><span class="mono" aria-hidden="true">03</span><h3>Deja una entrega</h3><p>Vuelve al hilo cuando cambies de proyecto. Si necesitas un documento editable, exporta tus notas Markdown a DOCX.</p></li></ol>
+  </div></section>
+  <section class="wrap architecture" id="arquitectura">
+    <div class="architecture-copy"><p class="mono eyebrow">02 / Arquitectura</p><h2>Nabla organiza el trabajo. Pi ejecuta el agente.</h2>
+      <p class="lead">La interfaz organiza el trabajo. El host nativo gestiona procesos y conexiones con las herramientas. El bucle del agente es Pi: Nabla no lo reimplementa.</p><dl class="facts"><div><dt>Proceso por sesión</dt><dd>El host supervisa Pi por RPC. Una sesión no es solo otra pestaña de chat.</dd></div><div><dt>Historial en disco</dt><dd>Pi conserva las conversaciones; Nabla las indexa en SQLite para buscarlas desde el escritorio.</dd></div><div><dt>Modelos a tu elección</dt><dd>El espacio de trabajo es local. La inferencia depende del proveedor que configures y puede usar un servicio remoto.</dd></div></dl></div>
+    <figure class="architecture-figure">
+      <img class="diagram" loading="lazy" src="./architecture-es.svg" alt="La interfaz organiza el trabajo. El host nativo gestiona procesos y conexiones con las herramientas. El bucle del agente es Pi: Nabla no lo reimplementa.">
+      <figcaption><a class="text-link" href="./architecture-es.svg">Ver diagrama completo <span aria-hidden="true">→</span></a><a class="text-link" href="./architecture-es.mmd">Fuente Mermaid <span aria-hidden="true">→</span></a></figcaption>
+    </figure>
+  </section>
+  <section class="band"><div class="wrap resources"><div><p class="mono eyebrow">03 / Nabla</p><h2>Pruébalo o sigue el código</h2></div>
+    <ul><li><a href="https://github.com/ipepio/nabla/releases/tag/v0.4.6">Qué incluye v0.4.6 <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/ipepio/nabla/tree/v0.4.6/src-tauri/src/rpc">Runtime RPC en Rust <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/ipepio/nabla">Código fuente · Apache 2.0 <span aria-hidden="true">↗</span></a></li><li><a href="https://ipepio.dev/es/projects/nabla">Caso de estudio <span aria-hidden="true">↗</span></a></li></ul></div></section>
 </main>
-<footer><div class="wrap"><span>Nabla · Isaac Pepió</span><a href="https://ipepio.dev/es/projects/nabla">Caso de estudio ↗</a><a href="../">Más proyectos</a></div></footer>
+<footer><div class="wrap"><span>Nabla · Isaac Pepió</span><a href="../">Proyectos <span aria-hidden="true">→</span></a></div></footer>
 </body>
 </html>

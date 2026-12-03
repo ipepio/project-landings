@@ -1,0 +1,7 @@
+flowchart TB
+  File[("Local .md file")] <-->|Tauri reads and saves| Editor["Editor · CodeMirror"]
+  Editor --> Parse["GFM parsing · markdown-it"]
+  Parse --> Preview["Preview · Shiki and Mermaid"]
+  Preview --> HTML["Standalone HTML"]
+  Parse --> Office["Block model → Rust"]
+  Office --> Formats["Editable DOCX and ODT"]

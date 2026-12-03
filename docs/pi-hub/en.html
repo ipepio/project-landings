@@ -1,24 +1,56 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pi-hub — Self-hosted runtime · MIT</title>
-<meta name="description" content="pi-hub runs persistent Pi agents on your infrastructure. Each agent has its own model, workspace, and memory, all managed from a central control panel.">
-<meta property="og:title" content="pi-hub — Self-hosted runtime · MIT">
-<meta property="og:description" content="pi-hub runs persistent Pi agents on your infrastructure. Each agent has its own model, workspace, and memory, all managed from a central control panel.">
-<link rel="canonical" href="https://ipepio.github.io/project-landings/pi-hub/en.html">
-<link rel="stylesheet" href="../site.css">
-<link rel="alternate" hreflang="es" href="https://ipepio.github.io/project-landings/pi-hub/"><link rel="alternate" hreflang="en" href="https://ipepio.github.io/project-landings/pi-hub/en.html">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>pi-hub — Agent runtime · Self-hosted</title>
+  <meta name="description" content="Run multiple Pi agents with their own models, sessions, and workspaces. In pi-hub the panel is a way to reach the work, not the process doing it.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="pi-hub — Agent runtime · Self-hosted">
+  <meta property="og:description" content="Run multiple Pi agents with their own models, sessions, and workspaces. In pi-hub the panel is a way to reach the work, not the process doing it.">
+  <meta property="og:url" content="https://ipepio.github.io/project-landings/pi-hub/en.html">
+  <meta property="og:image" content="https://ipepio.dev/api/media/file/pi-hub-portfolio-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ipepio.github.io/project-landings/pi-hub/en.html">
+<link rel="alternate" hreflang="en" href="https://ipepio.github.io/project-landings/pi-hub/en.html">
+<link rel="alternate" hreflang="es" href="https://ipepio.github.io/project-landings/pi-hub/">
+<link rel="alternate" hreflang="x-default" href="https://ipepio.github.io/project-landings/pi-hub/">
+  <link rel="icon" href="../media/pi-hub-mark.png">
+  <link rel="stylesheet" href="../site.css?v=bb9f3e6894">
 </head>
-<body class="pi-hub">
+<body class="project pi-hub">
 <a class="skip" href="#content">Skip to content</a>
-<header><div class="wrap bar"><a href="./en.html" class="brand">pi-hub</a><nav aria-label="Navigation"><a href="./" lang="es" hreflang="es">Español</a><a href="https://github.com/ipepio/pi-hub">GitHub ↗</a></nav></div></header>
+
+<header><div class="wrap topbar">
+  <a class="brand" href="./en.html"><img class="mark" src="../media/pi-hub-mark.png" width="28" height="28" alt="">pi-hub</a>
+  <nav aria-label="Main navigation"><a class="jump" href="#producto">Product</a><a class="jump" href="#arquitectura">Architecture</a><a class="language" href="./" lang="es" hreflang="es">Español</a><a href="https://github.com/ipepio/pi-hub">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
 <main id="content">
-<section class="wrap hero"><div><p class="kicker">Self-hosted runtime · MIT</p><h1>Agents that stay around after you close the tab.</h1><p class="lead">pi-hub runs persistent Pi agents on your infrastructure. Each agent has its own model, workspace, and memory, all managed from a central control panel.</p><div class="actions"><a class="button primary" href="https://github.com/ipepio/pi-hub#instalación-rápida-con-docker">Get started with Docker ↗</a><a class="button" href="https://github.com/ipepio/pi-hub">Source code</a></div></div>
-<figure class="diagram"><figcaption><strong>One control plane, separate agents</strong><span class="stamp">v0.12.0</span></figcaption><ol><li class="step"><h3>01 · Panel / API</h3><p>The panel and integrations use the Manager&#x27;s versioned API.</p></li><li class="step"><h3>02 · Manager</h3><p>Persist configuration, supervise processes, and centralize lifecycle control.</p></li><li class="step"><h3>03 · Runner + Pi</h3><p>Each agent gets its own process, configuration, and session catalogue.</p></li></ol></figure></section>
-<section class="wrap features"><h2>Under the hood</h2><div class="grid"><article class="card"><h3>Persistent sessions</h3><p>Resume conversations per agent. Web and Telegram can select sessions independently.</p></article><article class="card"><h3>Turns outlive the browser tab</h3><p>A client disconnect does not cancel the turn. The runtime manages concurrency and reconciles turns after Manager restarts.</p></article><article class="card"><h3>Channels that fit your setup</h3><p>Use the web channel or configure optional Telegram and voice integrations.</p></article><article class="card"><h3>You decide where it runs</h3><p>Docker and systemd setups are documented. You configure provider credentials and runtime access; this is not a hosted service.</p></article></div></section>
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="hero-copy"><p class="mono eyebrow">Agent runtime · Self-hosted</p><h1 id="headline">Multiple Pi agents, each with its own sessions.</h1>
+      <p class="lead">Run multiple Pi agents with their own models, sessions, and workspaces. In pi-hub the panel is a way to reach the work, not the process doing it.</p><div class="actions"><a class="button primary" href="https://github.com/ipepio/pi-hub/blob/v0.12.0/README.md#instalación-rápida-con-docker">Install with Docker <span aria-hidden="true">↗</span></a><a class="button secondary" href="https://github.com/ipepio/pi-hub/blob/v0.12.0/docs/manager-api-v1.md">Read the API docs <span aria-hidden="true">↗</span></a></div>
+      <p class="status"><span aria-hidden="true"></span>Self-hosted with Docker or systemd · MIT</p></div>
+    <figure class="product-frame" id="ejemplo">
+      <div class="frame-bar"><strong>Two tasks, two conversations</strong><span class="version">v0.12.0</span></div>
+      <div class="runtime-panel"><div class="services"><span>Web panel</span><span>Manager</span><span>Runner + Pi</span></div><ol><li><strong>Start a session for a handoff</strong><p>The Manager records the session and the Runner keeps its context.</p></li><li><strong>Switch to another task</strong><p>Create a separate session on the same agent without mixing the histories.</p></li><li><strong>Return to the first conversation</strong><p>Select the handoff in the panel or continue in Telegram without switching the other channel’s selection.</p></li></ol></div>
+      <figcaption>Illustrated workflow · session catalogue in v0.12.0</figcaption>
+    </figure>
+  </section>
+  <section class="band" id="producto"><div class="wrap">
+    <p class="mono eyebrow">01 / Product</p><h2>One control surface for multiple agents.</h2><ol class="steps"><li><span class="mono" aria-hidden="true">01</span><h3>Define the agent</h3><p>Give each profile its own model, workspace, and configuration. An agent for documentation doesn’t have to share another agent’s context.</p></li><li><span class="mono" aria-hidden="true">02</span><h3>Choose the conversation</h3><p>Open or resume sessions from the agent’s catalogue. Web and Telegram can select different sessions.</p></li><li><span class="mono" aria-hidden="true">03</span><h3>Control its lifecycle</h3><p>Inspect and operate the runtime from the panel or API. If you lose the connection, don’t start the turn again blindly.</p></li></ol>
+  </div></section>
+  <section class="wrap architecture" id="arquitectura">
+    <div class="architecture-copy"><p class="mono eyebrow">02 / Architecture</p><h2>The Manager is the boundary</h2>
+      <p class="lead">The panel and integrations call the same API. The Manager supervises Runners, records state, and keeps each agent’s internal port away from the client.</p><dl class="facts"><div><dt>One turn per agent</dt><dd>Admission blocks parallel turns on the same agent, not the rest of the runtime.</dd></div><div><dt>Recovery without pretending nothing broke</dt><dd>The Manager reconciles recorded state after a restart. It does not promise to replay a lost stream.</dd></div><div><dt>You operate it</dt><dd>You configure providers, access, and persistence. This is not a SaaS offering or a public production dashboard.</dd></div></dl></div>
+    <figure class="architecture-figure">
+      <img class="diagram" loading="lazy" src="./architecture-en.svg" alt="The panel and integrations call the same API. The Manager supervises Runners, records state, and keeps each agent’s internal port away from the client.">
+      <figcaption><a class="text-link" href="./architecture-en.svg">View full-size diagram <span aria-hidden="true">→</span></a><a class="text-link" href="./architecture-en.mmd">Mermaid source <span aria-hidden="true">→</span></a></figcaption>
+    </figure>
+  </section>
+  <section class="band"><div class="wrap resources"><div><p class="mono eyebrow">03 / pi-hub</p><h2>Try it or follow the code</h2></div>
+    <ul><li><a href="https://github.com/ipepio/pi-hub/releases/tag/v0.12.0">Release v0.12.0 <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/ipepio/pi-hub/blob/v0.12.0/docs/agent-sessions.md">Session catalogue <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/ipepio/pi-hub">Source code · MIT <span aria-hidden="true">↗</span></a></li><li><a href="https://ipepio.dev/en/projects/pi-hub">Case study <span aria-hidden="true">↗</span></a></li></ul></div></section>
 </main>
-<footer><div class="wrap"><span>pi-hub · Isaac Pepió</span><a href="https://ipepio.dev/en/projects/pi-hub">Case study ↗</a><a href="../">More projects</a></div></footer>
+<footer><div class="wrap"><span>pi-hub · Isaac Pepió</span><a href="../en.html">Projects <span aria-hidden="true">→</span></a></div></footer>
 </body>
 </html>

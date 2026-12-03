@@ -1,24 +1,68 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>pdf2md — Document → Markdown · In development</title>
-<meta name="description" content="pdf2md is a desktop project for recovering editable content from PDFs without uploading them. The goal is to preserve structure and use local OCR only when the PDF lacks a usable text layer.">
-<meta property="og:title" content="pdf2md — Document → Markdown · In development">
-<meta property="og:description" content="pdf2md is a desktop project for recovering editable content from PDFs without uploading them. The goal is to preserve structure and use local OCR only when the PDF lacks a usable text layer.">
-<link rel="canonical" href="https://ipepio.github.io/project-landings/pdf2md/en.html">
-<link rel="stylesheet" href="../site.css">
-<link rel="alternate" hreflang="es" href="https://ipepio.github.io/project-landings/pdf2md/"><link rel="alternate" hreflang="en" href="https://ipepio.github.io/project-landings/pdf2md/en.html">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101114">
+  <title>pdf2md — PDF → Markdown · Desktop prototype</title>
+  <meta name="description" content="pdf2md turns documents into Markdown on your machine. It uses digital text where available, runs OCR on pages that need it, and shows the result before you export.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="pdf2md — PDF → Markdown · Desktop prototype">
+  <meta property="og:description" content="pdf2md turns documents into Markdown on your machine. It uses digital text where available, runs OCR on pages that need it, and shows the result before you export.">
+  <meta property="og:url" content="https://ipepio.github.io/project-landings/pdf2md/en.html">
+  <meta property="og:image" content="https://ipepio.dev/api/media/file/pdf2md-portfolio-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://ipepio.github.io/project-landings/pdf2md/en.html">
+<link rel="alternate" hreflang="en" href="https://ipepio.github.io/project-landings/pdf2md/en.html">
+<link rel="alternate" hreflang="es" href="https://ipepio.github.io/project-landings/pdf2md/">
+<link rel="alternate" hreflang="x-default" href="https://ipepio.github.io/project-landings/pdf2md/">
+  <link rel="icon" href="../media/site-mark.svg">
+  <link rel="stylesheet" href="../site.css?v=bb9f3e6894">
 </head>
-<body class="pdf2md">
+<body class="project pdf2md">
 <a class="skip" href="#content">Skip to content</a>
-<header><div class="wrap bar"><a href="./en.html" class="brand">pdf2md</a><nav aria-label="Navigation"><a href="./" lang="es" hreflang="es">Español</a><a href="https://github.com/ipepio/pdf2md">GitHub ↗</a></nav></div></header>
+
+<header><div class="wrap topbar">
+  <a class="brand" href="./en.html"><span class="mark mark-text" aria-hidden="true">↓</span>pdf2md</a>
+  <nav aria-label="Main navigation"><a class="jump" href="#producto">Product</a><a class="jump" href="#arquitectura">Architecture</a><a class="language" href="./" lang="es" hreflang="es">Español</a><a href="https://github.com/ipepio/pdf2md">GitHub <span aria-hidden="true">↗</span></a></nav>
+</div></header>
 <main id="content">
-<section class="wrap hero"><div><p class="kicker">Document → Markdown · In development</p><h1>A PDF shouldn&#x27;t be the end of the document.</h1><p class="lead">pdf2md is a desktop project for recovering editable content from PDFs without uploading them. The goal is to preserve structure and use local OCR only when the PDF lacks a usable text layer.</p><div class="actions"><a class="button primary" href="https://github.com/ipepio/pdf2md">See repository status ↗</a></div></div>
-<figure class="diagram"><figcaption><strong>The planned flow, from start to finish</strong><span class="stamp">Preview</span></figcaption><ol><li class="step"><h3>01 · PDF</h3><p>Reuse the text layer in digital pages when it is good enough.</p></li><li class="step"><h3>02 · Local processing</h3><p>Apply selective OCR to scanned pages and reconstruct reading order.</p></li><li class="step"><h3>03 · Markdown</h3><p>Export editable content with headings, lists, tables, and images.</p></li></ol></figure></section>
-<section class="wrap features"><h2>Under the hood</h2><div class="grid"><article class="card"><h3>What&#x27;s here today</h3><p>The repository contains the workspace, a Tauri application shell, and shared Rust and TypeScript contracts.</p></article><article class="card"><h3>What&#x27;s missing</h3><p>Conversion, OCR, the viewer, export, and installers are not implemented. This page presents the design, not a working demo.</p></article><article class="card"><h3>The technical bet</h3><p>Keep the conversion core separate from the interface. The design needs no account, network, or GPU for document processing.</p></article><article class="card"><h3>Why Markdown</h3><p>The planned output is easy to edit, version, and reuse in an editor or documentation.</p></article></div></section>
+  <section class="wrap hero" aria-labelledby="headline">
+    <div class="hero-copy"><p class="mono eyebrow">PDF → Markdown · Desktop prototype</p><h1 id="headline">Get editable content back without uploading the PDF.</h1>
+      <p class="lead">pdf2md turns documents into Markdown on your machine. It uses digital text where available, runs OCR on pages that need it, and shows the result before you export.</p><div class="actions"><a class="button primary" href="https://github.com/ipepio/pdf2md#quickstart">See source and local setup <span aria-hidden="true">↗</span></a><a class="button secondary" href="#ejemplo">See the table example <span aria-hidden="true">→</span></a></div>
+      <p class="status"><span aria-hidden="true"></span>Implemented in the repository · No public installer</p></div>
+    <figure class="product-frame" id="ejemplo">
+      <div class="frame-bar"><strong>The same table, now editable</strong><span class="version">b577111</span></div>
+      <div class="pdf-panel">
+      <div class="pdf-input"><span class="mono">Input · PDF</span>
+        <img src="../media/pdf2md-fixture.png" width="810" height="194" alt="Cropped test PDF table with model, page count, and status columns">
+        <a class="text-link" href="../media/pdf2md-table.pdf">Open the test PDF <span aria-hidden="true">→</span></a></div>
+      <div class="pdf-output"><span class="mono">Output · Markdown</span><pre><code># Tabla de ejemplo
+
+| Modelo | Páginas | Estado |
+| --- | --- | --- |
+| Alpha | 3 | ok |
+| Beta | 12 | ok |
+| Gamma | 120 | revisar |</code></pre>
+        <a class="text-link" href="../media/pdf2md-result.md" download>Download the example .md</a></div>
+    </div>
+      <figcaption>Actual core output from a synthetic test PDF. This page does not convert files.</figcaption>
+    </figure>
+  </section>
+  <section class="band" id="producto"><div class="wrap">
+    <p class="mono eyebrow">01 / Product</p><h2>Copying text isn’t the same as recovering the document.</h2><ol class="steps"><li><span class="mono" aria-hidden="true">01</span><h3>Open and inspect the PDF</h3><p>The viewer lets you check what’s in the document before conversion. You don’t have to send it to an external service.</p></li><li><span class="mono" aria-hidden="true">02</span><h3>Convert page by page</h3><p>Keep readable native text. Rasterize image-only pages so local OCR can recover their text.</p></li><li><span class="mono" aria-hidden="true">03</span><h3>Check before exporting</h3><p>Review the Markdown and export it with relative images when needed. Check difficult scans and tables: the original formatting cannot always be recovered without mistakes.</p></li></ol>
+  </div></section>
+  <section class="wrap architecture" id="arquitectura">
+    <div class="architecture-copy"><p class="mono eyebrow">02 / Architecture</p><h2>Two extraction paths, one output</h2>
+      <p class="lead">PDFium opens the document. The Rust core normalizes native text and OCR output into the same model, reads order and structure, and produces Markdown for review and export.</p><dl class="facts"><div><dt>Selective CPU OCR</dt><dd>Recognizing every page would cost more and could degrade text that’s already in the PDF. The choice is made page by page.</dd></div><div><dt>Columns aren’t tables</dt><dd>Layout analysis distinguishes prose blocks from grids. Each case has a dedicated test document.</dd></div><div><dt>Available from source</dt><dd>The code contains conversion, preview, and export. You can try it from source; there is no public installer yet.</dd></div></dl></div>
+    <figure class="architecture-figure">
+      <img class="diagram" loading="lazy" src="./architecture-en.svg" alt="PDFium opens the document. The Rust core normalizes native text and OCR output into the same model, reads order and structure, and produces Markdown for review and export.">
+      <figcaption><a class="text-link" href="./architecture-en.svg">View full-size diagram <span aria-hidden="true">→</span></a><a class="text-link" href="./architecture-en.mmd">Mermaid source <span aria-hidden="true">→</span></a></figcaption>
+    </figure>
+  </section>
+  <section class="band"><div class="wrap resources"><div><p class="mono eyebrow">03 / pdf2md</p><h2>Try it or follow the code</h2></div>
+    <ul><li><a href="https://github.com/ipepio/pdf2md/blob/b577111f42a9309242169c143dcbc5d2da518174/fixtures/MANIFEST.md">Synthetic test PDFs <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/ipepio/pdf2md/blob/b577111f42a9309242169c143dcbc5d2da518174/crates/pdf2md-core/src/pipeline/mod.rs">Pipeline source <span aria-hidden="true">↗</span></a></li><li><a href="https://github.com/ipepio/pdf2md">Repository <span aria-hidden="true">↗</span></a></li><li><a href="https://ipepio.dev/en/projects/pdf2md">Case study <span aria-hidden="true">↗</span></a></li></ul></div></section>
 </main>
-<footer><div class="wrap"><span>pdf2md · Isaac Pepió</span><a href="https://ipepio.dev/en/projects/pdf2md">Case study ↗</a><a href="../">More projects</a></div></footer>
+<footer><div class="wrap"><span>pdf2md · Isaac Pepió</span><a href="../en.html">Projects <span aria-hidden="true">→</span></a></div></footer>
 </body>
 </html>

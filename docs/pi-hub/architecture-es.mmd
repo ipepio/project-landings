@@ -1,0 +1,7 @@
+flowchart TB
+  Web["Panel web"] <-->|HTTP / SSE| Manager["Manager · API v1"]
+  TG["Telegram · opcional"] <--> Manager
+  Manager <-->|WebSocket interno| Runner["Runner · uno por agente"]
+  Runner --> Pi["Pi · ejecuta el turno"]
+  Runner --> Files[("Sesiones del agente")]
+  Manager --> DB[("SQLite · sesiones y turnos")]
